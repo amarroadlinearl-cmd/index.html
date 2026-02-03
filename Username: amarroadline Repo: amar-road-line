@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Amar Road Line | Safe Transport, Strong Network</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- HEADER -->
+<header>
+  <img src="logo.png" class="logo">
+  <h1>Amar Road Line</h1>
+  <p>Safe Transport, Strong Network.</p>
+</header>
+
+<!-- CALL & WHATSAPP -->
+<div class="action-btns">
+  <a href="tel:7500134320" class="call">📞 Call Now</a>
+  <a href="https://wa.me/917500134320" target="_blank" class="whatsapp">💬 WhatsApp</a>
+</div>
+
+<!-- ABOUT -->
+<section>
+<h2>About Us</h2>
+<p>
+Amar Road Line has been serving the transport and logistics industry for over 20 years,
+backed by a strong network of 200+ trucks and trust of 100+ companies,
+ensuring safe, reliable, and on-time deliveries across India.
+</p>
+</section>
+
+<!-- ENQUIRY FORM -->
+<section class="form-section">
+<h2>Get Freight Quote / Enquiry</h2>
+
+<form action="mailto:amarroadlinearl@gmail.com" method="post" enctype="text/plain"
+onsubmit="sendWhatsApp()">
+
+<input type="text" id="name" placeholder="Name" required>
+<input type="tel" id="mobile" placeholder="Mobile Number" required>
+<input type="text" id="pickup" placeholder="Pickup Location" required>
+<input type="text" id="delivery" placeholder="Delivery Location" required>
+<input type="text" id="material" placeholder="Material Type">
+<input type="text" id="weight" placeholder="Weight (Approx)">
+<textarea id="message" placeholder="Message"></textarea>
+
+<button type="submit">Submit</button>
+</form>
+</section>
+
+<!-- WHY CHOOSE US -->
+<section>
+<h2>Why Choose Us</h2>
+<ul class="why">
+<li>✔ Safe & Secure Delivery</li>
+<li>✔ On-Time Delivery</li>
+<li>✔ GPS Tracking</li>
+<li>✔ Affordable Rates</li>
+</ul>
+</section>
+
+<!-- CONTACT -->
+<section>
+<h2>Contact Us</h2>
+<p><strong>Director:</strong> Mr. Kalpit Kumar Verma</p>
+<p><strong>Managing Director:</strong> Mr. Gaurav Kumar Verma (MBA - Finance / HR)</p>
+<p><strong>Office:</strong> Jagannathpur NH 74, Bazpur, Udham Singh Nagar, Uttarakhand</p>
+<p><strong>Mobile:</strong> 7500134320 / 7500746320</p>
+<p><strong>Email:</strong> amarroadlinearl@gmail.com</p>
+</section>
+
+<!-- MAP -->
+<section>
+<h2>Our Location</h2>
+<iframe 
+src="https://maps.google.com/maps?q=Jagannathpur%20NH%2074%20Bazpur&t=&z=13&ie=UTF8&iwloc=&output=embed"
+></iframe>
+</section>
+
+<footer>
+© 2026 Amar Road Line. All Rights Reserved.
+</footer>
+
+<script>
+function sendWhatsApp(){
+let text = `New Freight Enquiry%0A
+Name: ${name.value}%0A
+Mobile: ${mobile.value}%0A
+Pickup: ${pickup.value}%0A
+Delivery: ${delivery.value}%0A
+Material: ${material.value}%0A
+Weight: ${weight.value}%0A
+Message: ${message.value}`;
+
+window.open("https://wa.me/917500134320?text="+text);
+}
+</script>
+
+</body>
+</html>
+body{
+margin:0;
+font-family:Arial, Helvetica, sans-serif;
+background:#f4f6f8;
+}
+
+header{
+background:#0b3c5d;
+color:white;
+text-align:center;
+padding:20px;
+}
+
+.logo{
+width:120px;
+}
+
+.action-btns{
+position:fixed;
+right:10px;
+bottom:20px;
+display:flex;
+flex-direction:column;
+gap:10px;
+}
+
+.call, .whatsapp{
+color:white;
+padding:12px;
+text-decoration:none;
+border-radius:5px;
+font-weight:bold;
+text-align:center;
+}
+
+.call{background:#007bff;}
+.whatsapp{background:#25d366;}
+
+section{
+background:white;
+margin:15px;
+padding:20px;
+border-radius:8px;
+}
+
+h2{color:#0b3c5d;}
+
+.form-section input,
+.form-section textarea{
+width:100%;
+padding:10px;
+margin:8px 0;
+border:1px solid #ccc;
+border-radius:5px;
+}
+
+button{
+background:#0b3c5d;
+color:white;
+padding:12px;
+border:none;
+width:100%;
+border-radius:5px;
+font-size:16px;
+}
+
+.why li{
+list-style:none;
+padding:8px 0;
+font-size:16px;
+}
+
+iframe{
+width:100%;
+height:300px;
+border:0;
+}
+
+footer{
+background:#0b3c5d;
+color:white;
+text-align:center;
+padding:10px;
+}
